@@ -13,16 +13,6 @@
             "rp": "0"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "60",
-            "rp": "65"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -59,40 +49,20 @@
             "rp": "50"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
+            "wp": "40",
+            "rp": "45"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "amaranthus_red": {
       "name": "Amaranthus Red",
       "data": {
-        "ALAPUZHA": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "58"
-          }
-        },
         "ALUVA": {
           "KERALA": {
             "wp": "40",
             "rp": "60"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "60",
-            "rp": "65"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -171,16 +141,16 @@
         },
         "THRISSUR": {
           "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
             "wp": "45",
             "rp": "50"
+          },
+          "OUT_OF_STATE": {
+            "wp": "0",
+            "rp": "0"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "ash_gourd": {
       "name": "Ash Gourd",
@@ -201,17 +171,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "18",
-            "rp": "30"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "25",
+            "wp": "20",
             "rp": "30"
           }
         },
@@ -221,8 +181,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "23",
-            "rp": "28"
+            "wp": "20",
+            "rp": "25"
           }
         },
         "KOTTAYAM": {
@@ -237,17 +197,17 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "20",
-            "rp": "30"
+            "wp": "17",
+            "rp": "25"
           },
           "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "30"
+            "wp": "17",
+            "rp": "25"
           }
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "22",
+            "wp": "24",
             "rp": "30"
           },
           "OUT_OF_STATE": {
@@ -291,12 +251,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "30"
+            "wp": "22",
+            "rp": "35"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_kadali": {
       "name": "Banana Kadali",
@@ -317,7 +277,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_karppooravalli": {
       "name": "Banana Karppooravalli",
@@ -333,7 +293,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_nendran": {
       "name": "Banana Nendran",
@@ -358,20 +318,10 @@
             "rp": "60"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "65",
-            "rp": "70"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "64",
-            "rp": "68"
+            "rp": "69"
           },
           "OUT_OF_STATE": {
             "wp": "60",
@@ -390,17 +340,17 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "52",
+            "rp": "60"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "52",
+            "rp": "60"
           }
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "50",
+            "wp": "52",
             "rp": "60"
           },
           "OUT_OF_STATE": {
@@ -410,11 +360,11 @@
         },
         "PERUMBAVOOR": {
           "KERALA": {
-            "wp": "58",
+            "wp": "56",
             "rp": "65"
           },
           "OUT_OF_STATE": {
-            "wp": "58",
+            "wp": "55",
             "rp": "65"
           }
         },
@@ -424,8 +374,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "62",
+            "rp": "72"
           }
         },
         "THODUPUZHA": {
@@ -434,8 +384,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "THRISSUR": {
@@ -449,7 +399,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_njalipoovan": {
       "name": "Banana Njalipoovan",
@@ -470,18 +420,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "80",
-            "rp": "82"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "90",
-            "rp": "100"
+            "wp": "82",
+            "rp": "84"
           }
         },
         "ERNAKULAM": {
@@ -530,7 +470,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "82",
+            "wp": "80",
             "rp": "90"
           }
         },
@@ -556,16 +496,16 @@
         },
         "THRISSUR": {
           "KERALA": {
-            "wp": "60",
-            "rp": "70"
-          },
-          "OUT_OF_STATE": {
             "wp": "65",
             "rp": "75"
+          },
+          "OUT_OF_STATE": {
+            "wp": "70",
+            "rp": "80"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_palayanthodan": {
       "name": "Banana Palayanthodan",
@@ -596,8 +536,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "27",
-            "rp": "32"
+            "wp": "26",
+            "rp": "30"
           }
         },
         "KOTTAYAM": {
@@ -626,7 +566,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
+            "wp": "28",
             "rp": "35"
           }
         },
@@ -636,8 +576,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "26",
-            "rp": "35"
+            "wp": "25",
+            "rp": "30"
           }
         },
         "THALASSERY": {
@@ -666,12 +606,12 @@
             "rp": "35"
           },
           "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
+            "wp": "25",
+            "rp": "35"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_poovan": {
       "name": "Banana Poovan",
@@ -722,18 +662,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
-          }
-        },
-        "PERUMBAVOOR": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "55"
+            "wp": "30",
+            "rp": "35"
           }
         },
         "THODUPUZHA": {
@@ -742,8 +672,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "THRISSUR": {
@@ -757,7 +687,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "banana_robusta": {
       "name": "Banana Robusta",
@@ -782,24 +712,14 @@
             "rp": "34"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "27",
-            "rp": "32"
+            "wp": "30",
+            "rp": "34"
           }
         },
         "KOTTAYAM": {
@@ -818,8 +738,8 @@
             "rp": "35"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "30",
+            "rp": "40"
           }
         },
         "PALAKKAD": {
@@ -838,8 +758,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "27",
-            "rp": "35"
+            "wp": "25",
+            "rp": "30"
           }
         },
         "THALASSERY": {
@@ -849,7 +769,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "33",
-            "rp": "40"
+            "rp": "42"
           }
         },
         "THODUPUZHA": {
@@ -868,12 +788,12 @@
             "rp": "45"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
+            "wp": "32",
             "rp": "45"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "beetroot": {
       "name": "Beetroot",
@@ -898,24 +818,14 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "66",
-            "rp": "72"
+            "wp": "60",
+            "rp": "65"
           }
         },
         "KOTTAYAM": {
@@ -944,7 +854,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
+            "wp": "52",
             "rp": "60"
           }
         },
@@ -954,8 +864,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "36",
-            "rp": "48"
+            "wp": "34",
+            "rp": "45"
           }
         },
         "THALASSERY": {
@@ -964,8 +874,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "46"
+            "wp": "44",
+            "rp": "50"
           }
         },
         "THODUPUZHA": {
@@ -984,12 +894,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "30",
+            "rp": "40"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "bhindi": {
       "name": "Bhindi",
@@ -1001,7 +911,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "36",
-            "rp": "44"
+            "rp": "46"
           }
         },
         "ALUVA": {
@@ -1010,18 +920,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
+            "wp": "25",
             "rp": "40"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "25"
           }
         },
         "ERNAKULAM": {
@@ -1030,21 +930,11 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
+            "wp": "36",
+            "rp": "42"
           }
         },
         "KOTTAYAM": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "40"
-          }
-        },
-        "MANJERI": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
@@ -1054,14 +944,24 @@
             "rp": "45"
           }
         },
+        "MANJERI": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "40",
+            "rp": "50"
+          }
+        },
         "PALAKKAD": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "32",
-            "rp": "40"
+            "wp": "28",
+            "rp": "35"
           }
         },
         "PERUMBAVOOR": {
@@ -1070,8 +970,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "36",
-            "rp": "45"
+            "wp": "34",
+            "rp": "40"
           }
         },
         "THALASSERY": {
@@ -1105,7 +1005,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "bitter_gourd": {
       "name": "Bitter Gourd",
@@ -1126,18 +1026,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "60"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "70",
-            "rp": "75"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
+            "wp": "35",
+            "rp": "50"
           }
         },
         "ERNAKULAM": {
@@ -1146,14 +1036,14 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "52",
-            "rp": "57"
+            "wp": "50",
+            "rp": "55"
           }
         },
         "KOTTAYAM": {
           "KERALA": {
-            "wp": "70",
-            "rp": "82"
+            "wp": "60",
+            "rp": "70"
           },
           "OUT_OF_STATE": {
             "wp": "50",
@@ -1176,7 +1066,7 @@
             "rp": "50"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
+            "wp": "32",
             "rp": "40"
           }
         },
@@ -1207,7 +1097,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "50",
-            "rp": "56"
+            "rp": "60"
           }
         },
         "THRISSUR": {
@@ -1221,7 +1111,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "bottle_gourd": {
       "name": "Bottle Gourd",
@@ -1246,16 +1136,6 @@
             "rp": "20"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -1278,12 +1158,12 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "18",
-            "rp": "25"
+            "wp": "20",
+            "rp": "30"
           },
           "OUT_OF_STATE": {
-            "wp": "18",
-            "rp": "25"
+            "wp": "20",
+            "rp": "30"
           }
         },
         "PALAKKAD": {
@@ -1292,8 +1172,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "25"
+            "wp": "25",
+            "rp": "30"
           }
         },
         "PERUMBAVOOR": {
@@ -1302,8 +1182,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "26",
-            "rp": "35"
+            "wp": "24",
+            "rp": "30"
           }
         },
         "THALASSERY": {
@@ -1328,16 +1208,16 @@
         },
         "THRISSUR": {
           "KERALA": {
-            "wp": "30",
-            "rp": "40"
+            "wp": "0",
+            "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "25",
-            "rp": "35"
+            "wp": "20",
+            "rp": "30"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "bread_fruit": {
       "name": "Bread Fruit",
@@ -1367,155 +1247,13 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "55"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "46"
-          }
-        },
-        "KOTTAYAM": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "60"
-          }
-        },
-        "MANJERI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
-          }
-        },
-        "PALAKKAD": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "40"
-          }
-        },
-        "PERUMBAVOOR": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "36",
-            "rp": "45"
-          }
-        },
-        "THALASSERY": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "36",
-            "rp": "42"
-          }
-        },
-        "THODUPUZHA": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "50"
-          }
-        }
-      },
-      "lastUpdated": "December 15, 2026"
-    },
-    "brinjal_purple_long": {
-      "name": "Brinjal Purple Long",
-      "data": {
-        "THALASSERY": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "46"
-          }
-        },
-        "THRISSUR": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "40"
-          }
-        }
-      },
-      "lastUpdated": "December 15, 2026"
-    },
-    "brinjal_purple_round": {
-      "name": "Brinjal Purple Round",
-      "data": {
-        "ALAPUZHA": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "42"
-          }
-        },
-        "ALUVA": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "40"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
-          }
-        },
-        "ERNAKULAM": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "38",
+            "wp": "37",
             "rp": "42"
           }
         },
@@ -1535,18 +1273,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "27",
-            "rp": "35"
-          }
-        },
-        "PALAKKAD": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "25",
-            "rp": "30"
+            "wp": "35",
+            "rp": "46"
           }
         },
         "PERUMBAVOOR": {
@@ -1559,14 +1287,60 @@
             "rp": "38"
           }
         },
+        "THALASSERY": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "36",
+            "rp": "42"
+          }
+        },
         "THODUPUZHA": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "40",
+            "rp": "50"
+          }
+        }
+      },
+      "lastUpdated": "December 16, 2026"
+    },
+    "brinjal_purple_long": {
+      "name": "Brinjal Purple Long",
+      "data": {
+        "ALUVA": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "20",
+            "rp": "40"
+          }
+        },
+        "PALAKKAD": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "30",
+            "rp": "40"
+          }
+        },
+        "THALASSERY": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "44",
+            "rp": "50"
           }
         },
         "THRISSUR": {
@@ -1575,15 +1349,15 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "30"
+            "wp": "25",
+            "rp": "35"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
-    "cabbage": {
-      "name": "Cabbage",
+    "brinjal_purple_round": {
+      "name": "Brinjal Purple Round",
       "data": {
         "ALAPUZHA": {
           "KERALA": {
@@ -1591,7 +1365,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
+            "wp": "32",
             "rp": "42"
           }
         },
@@ -1605,24 +1379,14 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "35"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
+            "wp": "36",
+            "rp": "42"
           }
         },
         "KOTTAYAM": {
@@ -1661,8 +1425,104 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
+            "wp": "28",
+            "rp": "35"
+          }
+        },
+        "THODUPUZHA": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "35",
+            "rp": "45"
+          }
+        },
+        "THRISSUR": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "20",
+            "rp": "30"
+          }
+        }
+      },
+      "lastUpdated": "December 16, 2026"
+    },
+    "cabbage": {
+      "name": "Cabbage",
+      "data": {
+        "ALAPUZHA": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
             "wp": "34",
+            "rp": "42"
+          }
+        },
+        "ALUVA": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "25",
             "rp": "40"
+          }
+        },
+        "ERNAKULAM": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "35",
+            "rp": "40"
+          }
+        },
+        "KOTTAYAM": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "35",
+            "rp": "45"
+          }
+        },
+        "MANJERI": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "22",
+            "rp": "30"
+          }
+        },
+        "PALAKKAD": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "18",
+            "rp": "25"
+          }
+        },
+        "PERUMBAVOOR": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "34",
+            "rp": "45"
           }
         },
         "THALASSERY": {
@@ -1696,7 +1556,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "carrot": {
       "name": "Carrot",
@@ -1717,18 +1577,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "60"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "70",
-            "rp": "75"
+            "wp": "35",
+            "rp": "50"
           }
         },
         "ERNAKULAM": {
@@ -1737,7 +1587,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "67",
+            "wp": "66",
             "rp": "72"
           }
         },
@@ -1757,8 +1607,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "55"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "PALAKKAD": {
@@ -1777,8 +1627,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "56",
-            "rp": "68"
+            "wp": "46",
+            "rp": "55"
           }
         },
         "THALASSERY": {
@@ -1787,8 +1637,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "62"
+            "wp": "50",
+            "rp": "56"
           }
         },
         "THODUPUZHA": {
@@ -1807,12 +1657,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "60"
+            "wp": "30",
+            "rp": "40"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "cauliflower": {
       "name": "Cauliflower",
@@ -1837,24 +1687,14 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "50"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "42",
-            "rp": "47"
+            "wp": "38",
+            "rp": "42"
           }
         },
         "KOTTAYAM": {
@@ -1883,7 +1723,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
+            "wp": "32",
             "rp": "40"
           }
         },
@@ -1894,7 +1734,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "35",
-            "rp": "45"
+            "rp": "40"
           }
         },
         "THALASSERY": {
@@ -1928,7 +1768,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "cluster_beans": {
       "name": "Cluster Beans",
@@ -1953,23 +1793,13 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "26",
+            "wp": "28",
             "rp": "32"
           }
         },
@@ -1999,7 +1829,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "32",
+            "wp": "30",
             "rp": "40"
           }
         },
@@ -2009,8 +1839,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "34",
-            "rp": "40"
+            "wp": "36",
+            "rp": "45"
           }
         },
         "THALASSERY": {
@@ -2039,12 +1869,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "25",
-            "rp": "35"
+            "wp": "20",
+            "rp": "30"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "coconut": {
       "name": "Coconut",
@@ -2070,7 +1900,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "coleus": {
       "name": "Coleus",
@@ -2087,22 +1917,12 @@
         },
         "ALUVA": {
           "KERALA": {
-            "wp": "32",
+            "wp": "33",
             "rp": "50"
           },
           "OUT_OF_STATE": {
             "wp": "0",
             "rp": "0"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "85",
-            "rp": "90"
           }
         },
         "ERNAKULAM": {
@@ -2145,6 +1965,16 @@
             "rp": "0"
           }
         },
+        "PERUMBAVOOR": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "40",
+            "rp": "45"
+          }
+        },
         "THALASSERY": {
           "KERALA": {
             "wp": "0",
@@ -2167,16 +1997,16 @@
         },
         "THRISSUR": {
           "KERALA": {
-            "wp": "30",
-            "rp": "40"
+            "wp": "35",
+            "rp": "45"
           },
           "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
+            "wp": "30",
+            "rp": "40"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "colocasia": {
       "name": "Colocasia",
@@ -2206,16 +2036,6 @@
             "rp": "70"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "70",
-            "rp": "75"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -2223,7 +2043,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "65",
-            "rp": "70"
+            "rp": "72"
           }
         },
         "KOTTAYAM": {
@@ -2248,12 +2068,12 @@
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "60",
-            "rp": "70"
-          },
-          "OUT_OF_STATE": {
             "wp": "0",
             "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "60",
+            "rp": "70"
           }
         },
         "PERUMBAVOOR": {
@@ -2262,8 +2082,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "64",
-            "rp": "70"
+            "wp": "66",
+            "rp": "75"
           }
         },
         "THALASSERY": {
@@ -2297,7 +2117,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "colocasia_small": {
       "name": "Colocasia small",
@@ -2312,16 +2132,6 @@
             "rp": "48"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "50"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -2348,8 +2158,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "40",
+            "rp": "50"
           }
         },
         "PALAKKAD": {
@@ -2368,8 +2178,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
+            "wp": "44",
+            "rp": "50"
           }
         },
         "THODUPUZHA": {
@@ -2379,7 +2189,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "35",
-            "rp": "46"
+            "rp": "45"
           }
         },
         "THRISSUR": {
@@ -2393,7 +2203,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "cowpea": {
       "name": "Cowpea",
@@ -2404,8 +2214,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "58"
+            "wp": "52",
+            "rp": "60"
           }
         },
         "ALUVA": {
@@ -2418,23 +2228,13 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "95",
-            "rp": "100"
-          },
-          "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "40"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
-            "wp": "58",
-            "rp": "62"
+            "wp": "55",
+            "rp": "60"
           },
           "OUT_OF_STATE": {
-            "wp": "36",
+            "wp": "38",
             "rp": "42"
           }
         },
@@ -2444,8 +2244,8 @@
             "rp": "70"
           },
           "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "55"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "MANJERI": {
@@ -2454,8 +2254,8 @@
             "rp": "60"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "30",
+            "rp": "40"
           }
         },
         "PALAKKAD": {
@@ -2464,8 +2264,8 @@
             "rp": "50"
           },
           "OUT_OF_STATE": {
-            "wp": "25",
-            "rp": "30"
+            "wp": "28",
+            "rp": "35"
           }
         },
         "PERUMBAVOOR": {
@@ -2474,8 +2274,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "38"
+            "wp": "26",
+            "rp": "35"
           }
         },
         "THALASSERY": {
@@ -2509,7 +2309,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "cucumber": {
       "name": "Cucumber",
@@ -2520,8 +2320,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "28"
+            "wp": "18",
+            "rp": "26"
           }
         },
         "ALUVA": {
@@ -2530,18 +2330,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "13",
+            "wp": "16",
             "rp": "30"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "20",
-            "rp": "25"
-          },
-          "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "25"
           }
         },
         "ERNAKULAM": {
@@ -2550,8 +2340,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "22",
-            "rp": "27"
+            "wp": "25",
+            "rp": "30"
           }
         },
         "KOTTAYAM": {
@@ -2566,22 +2356,22 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "16",
+            "wp": "17",
             "rp": "25"
           },
           "OUT_OF_STATE": {
-            "wp": "16",
+            "wp": "17",
             "rp": "25"
           }
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "15",
-            "rp": "20"
-          },
-          "OUT_OF_STATE": {
             "wp": "0",
             "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "15",
+            "rp": "20"
           }
         },
         "PERUMBAVOOR": {
@@ -2625,7 +2415,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "dioscorea__yam_": {
       "name": "Dioscorea (Yam)",
@@ -2641,7 +2431,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "drumstick": {
       "name": "Drumstick",
@@ -2666,24 +2456,14 @@
             "rp": "140"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "110",
-            "rp": "120"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "126",
-            "rp": "132"
+            "wp": "137",
+            "rp": "142"
           }
         },
         "KOTTAYAM": {
@@ -2752,12 +2532,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "130",
-            "rp": "140"
+            "wp": "100",
+            "rp": "110"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "elephant_foot_yam": {
       "name": "Elephant foot yam",
@@ -2774,22 +2554,12 @@
         },
         "ALUVA": {
           "KERALA": {
-            "wp": "35",
+            "wp": "34",
             "rp": "50"
           },
           "OUT_OF_STATE": {
             "wp": "0",
             "rp": "0"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
           }
         },
         "ERNAKULAM": {
@@ -2798,7 +2568,7 @@
             "rp": "45"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
+            "wp": "36",
             "rp": "40"
           }
         },
@@ -2828,7 +2598,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "25",
+            "wp": "28",
             "rp": "35"
           }
         },
@@ -2873,7 +2643,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "french_beans": {
       "name": "French Beans",
@@ -2884,8 +2654,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "52",
-            "rp": "60"
+            "wp": "50",
+            "rp": "58"
           }
         },
         "ALUVA": {
@@ -2896,16 +2666,6 @@
           "OUT_OF_STATE": {
             "wp": "50",
             "rp": "60"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "70",
-            "rp": "75"
           }
         },
         "ERNAKULAM": {
@@ -2924,8 +2684,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "55",
+            "rp": "65"
           }
         },
         "MANJERI": {
@@ -2934,8 +2694,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "PALAKKAD": {
@@ -2954,7 +2714,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "56",
+            "wp": "55",
             "rp": "65"
           }
         },
@@ -2989,7 +2749,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "ginger": {
       "name": "Ginger",
@@ -3014,24 +2774,14 @@
             "rp": "100"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "70",
-            "rp": "80"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "70",
-            "rp": "75"
+            "wp": "67",
+            "rp": "72"
           }
         },
         "KOTTAYAM": {
@@ -3046,8 +2796,18 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "90",
-            "rp": "100"
+            "wp": "100",
+            "rp": "120"
+          },
+          "OUT_OF_STATE": {
+            "wp": "0",
+            "rp": "0"
+          }
+        },
+        "PALAKKAD": {
+          "KERALA": {
+            "wp": "60",
+            "rp": "70"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -3056,12 +2816,12 @@
         },
         "PERUMBAVOOR": {
           "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
             "wp": "76",
             "rp": "85"
+          },
+          "OUT_OF_STATE": {
+            "wp": "0",
+            "rp": "0"
           }
         },
         "THALASSERY": {
@@ -3080,8 +2840,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "65",
-            "rp": "75"
+            "wp": "70",
+            "rp": "80"
           }
         },
         "THRISSUR": {
@@ -3095,21 +2855,11 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "gooseberry": {
       "name": "Gooseberry",
       "data": {
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "60"
-          }
-        },
         "KOTTAYAM": {
           "KERALA": {
             "wp": "0",
@@ -3126,7 +2876,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "40",
+            "wp": "42",
             "rp": "50"
           }
         },
@@ -3136,12 +2886,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "40",
+            "rp": "50"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "green_chilli__big_": {
       "name": "Green Chilli (Big)",
@@ -3152,8 +2902,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "70",
-            "rp": "78"
+            "wp": "65",
+            "rp": "73"
           }
         },
         "ALUVA": {
@@ -3162,18 +2912,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
+            "wp": "60",
             "rp": "80"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "60"
           }
         },
         "ERNAKULAM": {
@@ -3182,8 +2922,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "68",
-            "rp": "75"
+            "wp": "65",
+            "rp": "70"
           }
         },
         "KOTTAYAM": {
@@ -3212,8 +2952,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "80",
-            "rp": "90"
+            "wp": "70",
+            "rp": "80"
           }
         },
         "PERUMBAVOOR": {
@@ -3222,8 +2962,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "58",
+            "rp": "65"
           }
         },
         "THALASSERY": {
@@ -3252,12 +2992,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "47",
+            "rp": "60"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "lime__big_": {
       "name": "Lime (Big)",
@@ -3270,26 +3010,6 @@
           "OUT_OF_STATE": {
             "wp": "80",
             "rp": "90"
-          }
-        },
-        "ALUVA": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "80",
-            "rp": "100"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "65",
-            "rp": "70"
           }
         },
         "ERNAKULAM": {
@@ -3308,7 +3028,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
+            "wp": "60",
             "rp": "70"
           }
         },
@@ -3348,12 +3068,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "65",
-            "rp": "75"
+            "wp": "60",
+            "rp": "70"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "lime__small_": {
       "name": "Lime (Small)",
@@ -3376,16 +3096,6 @@
           "OUT_OF_STATE": {
             "wp": "3",
             "rp": "5"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "5",
-            "rp": "6"
           }
         },
         "ERNAKULAM": {
@@ -3449,7 +3159,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "little_gourd_coccinea": {
       "name": "Little Gourd Coccinea",
@@ -3460,8 +3170,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "38",
-            "rp": "46"
+            "wp": "40",
+            "rp": "48"
           }
         },
         "ALUVA": {
@@ -3474,34 +3184,24 @@
             "rp": "60"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "50"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "49",
-            "rp": "55"
+            "wp": "57",
+            "rp": "62"
           }
         },
         "KOTTAYAM": {
           "KERALA": {
-            "wp": "48",
-            "rp": "58"
+            "wp": "55",
+            "rp": "65"
           },
           "OUT_OF_STATE": {
-            "wp": "48",
-            "rp": "58"
+            "wp": "55",
+            "rp": "65"
           }
         },
         "MANJERI": {
@@ -3530,8 +3230,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "50",
-            "rp": "58"
+            "wp": "54",
+            "rp": "60"
           }
         },
         "THALASSERY": {
@@ -3540,8 +3240,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "62"
+            "wp": "60",
+            "rp": "67"
           }
         },
         "THODUPUZHA": {
@@ -3556,8 +3256,8 @@
         },
         "THRISSUR": {
           "KERALA": {
-            "wp": "55",
-            "rp": "65"
+            "wp": "0",
+            "rp": "0"
           },
           "OUT_OF_STATE": {
             "wp": "50",
@@ -3565,7 +3265,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "mango__bangarapally_": {
       "name": "Mango (Bangarapally)",
@@ -3600,16 +3300,6 @@
             "rp": "60"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "100",
-            "rp": "110"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -3636,8 +3326,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "90",
-            "rp": "100"
+            "wp": "80",
+            "rp": "90"
           }
         },
         "PALAKKAD": {
@@ -3646,8 +3336,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "90",
-            "rp": "100"
+            "wp": "100",
+            "rp": "120"
           }
         },
         "PERUMBAVOOR": {
@@ -3656,8 +3346,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "58",
-            "rp": "70"
+            "wp": "55",
+            "rp": "65"
           }
         },
         "THALASSERY": {
@@ -3676,8 +3366,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "65",
-            "rp": "75"
+            "wp": "70",
+            "rp": "80"
           }
         },
         "THRISSUR": {
@@ -3686,12 +3376,12 @@
             "rp": "90"
           },
           "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
+            "wp": "70",
+            "rp": "80"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "mango__malgoa_": {
       "name": "Mango (Malgoa)",
@@ -3747,18 +3437,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "37",
-            "rp": "50"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "55",
-            "rp": "60"
+            "wp": "35",
+            "rp": "40"
           }
         },
         "ERNAKULAM": {
@@ -3767,8 +3447,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "46",
-            "rp": "52"
+            "wp": "38",
+            "rp": "42"
           }
         },
         "KOTTAYAM": {
@@ -3787,8 +3467,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "48",
-            "rp": "54"
+            "wp": "46",
+            "rp": "52"
           }
         },
         "PALAKKAD": {
@@ -3797,7 +3477,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "45",
+            "wp": "44",
             "rp": "50"
           }
         },
@@ -3807,8 +3487,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "42",
-            "rp": "45"
+            "wp": "44",
+            "rp": "47"
           }
         },
         "THALASSERY": {
@@ -3837,12 +3517,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "55"
+            "wp": "38",
+            "rp": "45"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "onion__small_": {
       "name": "Onion (small)",
@@ -3853,8 +3533,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "160",
-            "rp": "170"
+            "wp": "165",
+            "rp": "175"
           }
         },
         "ALUVA": {
@@ -3867,24 +3547,14 @@
             "rp": "180"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "160",
-            "rp": "170"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "162",
-            "rp": "167"
+            "wp": "165",
+            "rp": "170"
           }
         },
         "KOTTAYAM": {
@@ -3923,7 +3593,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "166",
+            "wp": "167",
             "rp": "175"
           }
         },
@@ -3958,7 +3628,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "pineapple__maurituis_": {
       "name": "Pineapple (Maurituis)",
@@ -3979,15 +3649,15 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "pineapple__maurituis__ripe": {
       "name": "Pineapple (Maurituis) ripe",
       "data": {
         "ALAPUZHA": {
           "KERALA": {
-            "wp": "50",
-            "rp": "58"
+            "wp": "52",
+            "rp": "60"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -3998,16 +3668,6 @@
           "KERALA": {
             "wp": "40",
             "rp": "45"
-          },
-          "OUT_OF_STATE": {
-            "wp": "0",
-            "rp": "0"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "45",
-            "rp": "48"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -4026,8 +3686,8 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "50",
-            "rp": "60"
+            "wp": "45",
+            "rp": "55"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -4036,11 +3696,21 @@
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "40",
+            "wp": "42",
             "rp": "50"
           },
           "OUT_OF_STATE": {
             "wp": "0",
+            "rp": "0"
+          }
+        },
+        "PERUMBAVOOR": {
+          "KERALA": {
+            "wp": "42",
+            "rp": "45"
+          },
+          "OUT_OF_STATE": {
+            "wp": "5",
             "rp": "0"
           }
         },
@@ -4066,7 +3736,7 @@
         },
         "VAZHAKULAM": {
           "KERALA": {
-            "wp": "31",
+            "wp": "33",
             "rp": "0"
           },
           "OUT_OF_STATE": {
@@ -4075,7 +3745,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "potato": {
       "name": "Potato",
@@ -4086,8 +3756,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "28",
-            "rp": "36"
+            "wp": "30",
+            "rp": "38"
           }
         },
         "ALUVA": {
@@ -4096,18 +3766,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
-            "rp": "50"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "35"
+            "wp": "20",
+            "rp": "40"
           }
         },
         "ERNAKULAM": {
@@ -4127,7 +3787,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "32",
-            "rp": "36"
+            "rp": "38"
           }
         },
         "MANJERI": {
@@ -4136,8 +3796,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "25",
-            "rp": "30"
+            "wp": "24",
+            "rp": "32"
           }
         },
         "PALAKKAD": {
@@ -4146,8 +3806,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "42",
+            "rp": "50"
           }
         },
         "PERUMBAVOOR": {
@@ -4191,7 +3851,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "pumpkin": {
       "name": "Pumpkin",
@@ -4216,16 +3876,6 @@
             "rp": "30"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "20",
-            "rp": "25"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -4233,7 +3883,7 @@
           },
           "OUT_OF_STATE": {
             "wp": "22",
-            "rp": "26"
+            "rp": "27"
           }
         },
         "KOTTAYAM": {
@@ -4272,7 +3922,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "21",
+            "wp": "23",
             "rp": "30"
           }
         },
@@ -4292,8 +3942,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "15",
-            "rp": "25"
+            "wp": "20",
+            "rp": "30"
           }
         },
         "THRISSUR": {
@@ -4302,12 +3952,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "18",
-            "rp": "25"
+            "wp": "20",
+            "rp": "30"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "radish_red": {
       "name": "Radish Red",
@@ -4378,7 +4028,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
+            "wp": "55",
             "rp": "65"
           }
         },
@@ -4393,19 +4043,19 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "snake_gourd": {
       "name": "Snake Gourd",
       "data": {
         "ALAPUZHA": {
           "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
             "wp": "40",
             "rp": "48"
+          },
+          "OUT_OF_STATE": {
+            "wp": "0",
+            "rp": "0"
           }
         },
         "ALUVA": {
@@ -4415,16 +4065,6 @@
           },
           "OUT_OF_STATE": {
             "wp": "15",
-            "rp": "30"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "25",
-            "rp": "30"
-          },
-          "OUT_OF_STATE": {
-            "wp": "25",
             "rp": "30"
           }
         },
@@ -4450,8 +4090,8 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "35",
-            "rp": "45"
+            "wp": "32",
+            "rp": "40"
           },
           "OUT_OF_STATE": {
             "wp": "30",
@@ -4474,8 +4114,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "38"
+            "wp": "28",
+            "rp": "35"
           }
         },
         "THALASSERY": {
@@ -4484,8 +4124,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "36"
+            "wp": "36",
+            "rp": "42"
           }
         },
         "THODUPUZHA": {
@@ -4509,7 +4149,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "sweet_potato": {
       "name": "Sweet Potato",
@@ -4525,7 +4165,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "tapioca": {
       "name": "Tapioca",
@@ -4550,20 +4190,10 @@
             "rp": "40"
           }
         },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "40",
-            "rp": "45"
-          },
-          "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "35"
-          }
-        },
         "ERNAKULAM": {
           "KERALA": {
-            "wp": "30",
-            "rp": "35"
+            "wp": "32",
+            "rp": "36"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -4582,8 +4212,8 @@
         },
         "MANJERI": {
           "KERALA": {
-            "wp": "26",
-            "rp": "34"
+            "wp": "24",
+            "rp": "32"
           },
           "OUT_OF_STATE": {
             "wp": "0",
@@ -4592,12 +4222,12 @@
         },
         "PALAKKAD": {
           "KERALA": {
-            "wp": "28",
-            "rp": "35"
-          },
-          "OUT_OF_STATE": {
             "wp": "0",
             "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "25",
+            "rp": "35"
           }
         },
         "PERUMBAVOOR": {
@@ -4641,7 +4271,7 @@
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "tomato": {
       "name": "Tomato",
@@ -4662,18 +4292,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "35",
+            "wp": "37",
             "rp": "50"
-          }
-        },
-        "CHALAI": {
-          "KERALA": {
-            "wp": "0",
-            "rp": "0"
-          },
-          "OUT_OF_STATE": {
-            "wp": "40",
-            "rp": "45"
           }
         },
         "ERNAKULAM": {
@@ -4682,8 +4302,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "38",
-            "rp": "45"
+            "wp": "45",
+            "rp": "50"
           }
         },
         "KOTTAYAM": {
@@ -4692,8 +4312,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "45",
-            "rp": "55"
+            "wp": "50",
+            "rp": "60"
           }
         },
         "MANJERI": {
@@ -4702,8 +4322,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "28",
-            "rp": "32"
+            "wp": "30",
+            "rp": "34"
           }
         },
         "PALAKKAD": {
@@ -4712,8 +4332,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "30",
-            "rp": "35"
+            "wp": "32",
+            "rp": "40"
           }
         },
         "PERUMBAVOOR": {
@@ -4722,7 +4342,7 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "36",
+            "wp": "37",
             "rp": "45"
           }
         },
@@ -4752,12 +4372,12 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "36",
+            "wp": "35",
             "rp": "45"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     },
     "water_melon": {
       "name": "Water melon",
@@ -4767,6 +4387,16 @@
     "winged_beans": {
       "name": "Winged Beans",
       "data": {
+        "ALUVA": {
+          "KERALA": {
+            "wp": "0",
+            "rp": "0"
+          },
+          "OUT_OF_STATE": {
+            "wp": "65",
+            "rp": "80"
+          }
+        },
         "ERNAKULAM": {
           "KERALA": {
             "wp": "0",
@@ -4803,8 +4433,8 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "58",
-            "rp": "65"
+            "wp": "54",
+            "rp": "60"
           }
         },
         "THRISSUR": {
@@ -4813,13 +4443,13 @@
             "rp": "0"
           },
           "OUT_OF_STATE": {
-            "wp": "60",
-            "rp": "70"
+            "wp": "50",
+            "rp": "60"
           }
         }
       },
-      "lastUpdated": "December 15, 2026"
+      "lastUpdated": "December 16, 2026"
     }
   },
-  "date": "December 15, 2026"
+  "date": "December 16, 2026"
 }
